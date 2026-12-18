@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071621">
+  <meta name="description" content="Calculate line-scan sampling across and along the web, then prove the smallest required label defect at production speed.">
+  <meta name="author" content="Royal Coat">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://royalcoatworld.com/insights/line-scan-label-inspection-defect-size-line-rate/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://royalcoatworld.com/insights/line-scan-label-inspection-defect-size-line-rate/">
+  <meta property="og:title" content="Line-Scan Label Inspection: Defect Size and Line Rate">
+  <meta property="og:description" content="Calculate line-scan sampling across and along the web, then prove the smallest required label defect at production speed.">
+  <meta property="og:image" content="https://royalcoatworld.com/royal-coat/royal-coat-logo-transparent.png">
+  <meta property="og:site_name" content="Royal Coat">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="/royal-coat/rc-logo.png">
+  <link rel="stylesheet" href="/blog.css">
+  <title>Line-Scan Label Inspection: Defect Size and Line Rate | Royal Coat Insights</title>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://royalcoatworld.com/insights/line-scan-label-inspection-defect-size-line-rate/#article","headline":"Line-Scan Label Inspection: Defect Size and Line Rate","description":"Calculate line-scan sampling across and along the web, then prove the smallest required label defect at production speed.","datePublished":"2026-12-18","dateModified":"2026-12-18","mainEntityOfPage":"https://royalcoatworld.com/insights/line-scan-label-inspection-defect-size-line-rate/","author":{"@type":"Organization","name":"Royal Coat","url":"https://royalcoatworld.com"},"publisher":{"@type":"Organization","name":"Royal Coat","url":"https://royalcoatworld.com","logo":{"@type":"ImageObject","url":"https://royalcoatworld.com/royal-coat/royal-coat-logo-transparent.png"}},"about":["Flexographic printing","Web Inspection and Camera Specification"],"keywords":"Web Inspection and Camera Specification, flexographic printing India, labels and flexible packaging","citation":["https://www.teledynevisionsolutions.com/en-in/learn/learning-center/machine-vision/beyond-camera-specs-what-drives-line-scan-image-quality-at-production-speeds/","https://www.automate.org/vision/tech-papers/understanding-line-scan-applications","https://docs.baslerweb.com/line-scan-gige-use-cases","https://www.praticompany.com/prodotti/saturn-midi/"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Royal Coat","item":"https://royalcoatworld.com/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://royalcoatworld.com/insights/"},{"@type":"ListItem","position":3,"name":"Line-Scan Label Inspection: Defect Size and Line Rate","item":"https://royalcoatworld.com/insights/line-scan-label-inspection-defect-size-line-rate/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does a 4K line-scan camera guarantee a 0.30 mm defect will be found?","acceptedAnswer":{"@type":"Answer","text":"No. Check the actual field of view, along-web sampling, image contrast, focus, exposure and the inspection rule, then demonstrate detection on production stock."}},{"@type":"Question","name":"Does increasing web speed always make along-web sampling coarser?","acceptedAnswer":{"@type":"Answer","text":"At a fixed line rate, yes. With distance-based triggering, sampling can stay constant if the full system keeps up with the higher trigger rate."}},{"@type":"Question","name":"Should I raise sensitivity when defects go missing at speed?","acceptedAnswer":{"@type":"Answer","text":"Compare the captured images first. Sensitivity will not restore detail that is blurred or was not sampled adequately."}}]}]}</script>
+</head>
+<body>
+  <header class="insight-header">
+    <a class="insight-brand" href="/" aria-label="Royal Coat home"><img src="/royal-coat/royal-coat-logo-transparent.png" alt="Royal Coat"></a>
+    <nav aria-label="Page navigation"><a href="/">Company</a><a href="/insights/">All Insights</a><a class="contact-link" href="/#contact">Get in Touch</a></nav>
+  </header>
+  <main>
+    <article class="article">
+      <header class="article-hero">
+        <div class="article-hero__inner">
+          <a class="back-link" href="/insights/">← Royal Coat Insights</a>
+          <p class="eyebrow">Web Inspection and Camera Specification</p>
+          <h1>Line-Scan Label Inspection: Defect Size and Line Rate</h1>
+          <p class="dek">Calculate line-scan sampling across and along the web, then prove the smallest required label defect at production speed.</p>
+          <div class="article-meta"><time datetime="2026-12-18">18 December 2026</time><span>6 min read</span><span>Royal Coat</span></div>
+        </div>
+      </header>
+      <div class="article-layout">
+        <div class="article-body">
+          <p class="intro">An inspection camera flags a void at setup speed and misses the same void when the rewinder reaches production speed. Before changing the sensitivity setting, find out what the camera actually records at each speed. A line-scan system samples across the web with each image line and along the web as it acquires successive lines. A quoted camera resolution by itself does not tell you what a small defect will look like in both directions.</p>
+          <section>
+      <h2>Specify a defect the supplier can demonstrate</h2>
+      <p>Write down the smallest defect that must be found, its position and the material it appears on. State its dimensions in both directions. A narrow machine-direction scratch and a round void can have similar area but present different widths to the camera. Supply a known good sample and representative rejects on the actual stock, including low-contrast examples. If there are multiple lanes, agree which features must be checked at the edges as well as in the centre.</p>
+<p>Agree what counts as a detection and what counts as a reject before looking at the camera list. A fine mark in a decorative solid may be judged differently from missing text on a critical panel. Give the integrator the material, full line-speed range, usable web width and the position of the camera in the process. If the specification simply says the system must detect every defect, ask the buyer to define representative defects and acceptance limits.</p>
+    </section>
+<section>
+      <h2>Calculate sampling across the web</h2>
+      <p>Divide the width that the camera actually images at the web by the number of active pixels representing that width. Use the calibrated field of view, including any margin, rather than the nominal slit width. With a 400 mm field of view and 4,096 active pixels, the nominal sampling interval is about 0.098 mm per pixel. A 0.30 mm feature across the web spans about three nominal pixels before allowing for focus, contrast or the way the feature falls on the pixel grid.</p>
+<p>Take the figure as a starting point, not a pass criterion. The same camera viewing 450 mm instead gives about 0.110 mm per pixel, so the same feature now spans fewer than three nominal pixels. Ask the supplier to confirm the actual inspected width, usable margins and, for multiple cameras, the coverage where views meet. A wider field may be needed to keep the web edge in view, but it changes the sampling available to judge defects.</p>
+    </section>
+<section>
+      <h2>Calculate the line rate at the actual web speed</h2>
+      <p>Along the web, the sampling interval is the distance the film travels between image lines. To acquire one line every 0.10 mm at 180 metres per minute, divide 3,000 mm per second by 0.10 mm. The result is 30,000 lines per second, or 30 kHz. At a fixed 30 kHz and 240 metres per minute, the interval grows to about 0.133 mm. The same defect then occupies fewer image lines in the direction of travel.</p>
+<p>An encoder can trigger acquisition by distance travelled rather than by elapsed time. That helps keep the scale consistent as speed varies, provided the encoder tracks the moving web and the configured system can acquire at the required rate. Ask the integrator how it reports or handles missing lines, rejected triggers or gaps in inspection. Check the operating limit with the actual camera mode and processing configuration. A maximum rate from the camera brochure does not establish what the complete system can sustain.</p>
+    </section>
+<section>
+      <h2>Distinguish a weak image from an incorrect inspection setting</h2>
+      <p>Ask for the captured image of a known defect at setup speed and at the target speed. If the feature is sharp at low speed and smears along the web at high speed, review exposure and lighting as well as line timing. A shorter exposure can reduce motion blur but gives the camera less time to gather light. If the image is already sharp and the feature is visible but the system does not flag it, check the inspection region, reference and threshold before replacing the camera.</p>
+<p>Compare the same feature near the operator side, centre and drive side. A defect visible in one lane and lost in another calls for a check of the image across the width. Maintain the approved setup while comparing samples. Record what changed, so an improvement caused by better illumination does not get credited to a sensitivity adjustment.</p>
+    </section>
+<section>
+      <h2>Accept the system on the production roll</h2>
+      <p>Run a controlled roll with known defect examples and normal material variation. Include full speed and the starts or slowdowns the job actually uses. Record the defects detected, any misses and the false stops separately. Confirm that a detected defect also reaches the intended correction point or appears at the right location in the roll record. PRATI’s SATURN Midi incorporates in-line web inspection, but the defect and speed acceptance limits still need to be agreed for the actual installation.</p>
+<p>For an inspection review, send Royal Coat the web width, running speed, the smallest defect dimensions in both directions, and accepted and rejected samples. Include captured images if a system is already installed.</p>
+    </section>
+          <section class="source-note" aria-labelledby="sources-title"><p class="eyebrow">Technical references</p><h2 id="sources-title">Sources checked for this guide</h2><a href="https://www.teledynevisionsolutions.com/en-in/learn/learning-center/machine-vision/beyond-camera-specs-what-drives-line-scan-image-quality-at-production-speeds/" target="_blank" rel="noopener noreferrer">Teledyne Vision Solutions — Cross-web and down-web sampling, exposure and lighting</a><a href="https://www.automate.org/vision/tech-papers/understanding-line-scan-applications" target="_blank" rel="noopener noreferrer">Association for Advancing Automation — Teledyne DALSA technical paper on line scan</a><a href="https://docs.baslerweb.com/line-scan-gige-use-cases" target="_blank" rel="noopener noreferrer">Basler product documentation — Encoder-triggered acquisition for moving webs</a><a href="https://www.praticompany.com/prodotti/saturn-midi/" target="_blank" rel="noopener noreferrer">PRATI — SATURN Midi in-line web inspection</a></section>
+          <section class="faq" aria-labelledby="faq-title"><p class="eyebrow">Questions from production and purchasing teams</p><h2 id="faq-title">What to ask about web inspection and camera specification</h2>
+    <details>
+      <summary>Does a 4K line-scan camera guarantee a 0.30 mm defect will be found?</summary>
+      <p>No. Check the actual field of view, along-web sampling, image contrast, focus, exposure and the inspection rule, then demonstrate detection on production stock.</p>
+    </details>
+    <details>
+      <summary>Does increasing web speed always make along-web sampling coarser?</summary>
+      <p>At a fixed line rate, yes. With distance-based triggering, sampling can stay constant if the full system keeps up with the higher trigger rate.</p>
+    </details>
+    <details>
+      <summary>Should I raise sensitivity when defects go missing at speed?</summary>
+      <p>Compare the captured images first. Sensitivity will not restore detail that is blurred or was not sampled adequately.</p>
+    </details></section>
+        </div>
+        <aside class="article-cta"><p class="eyebrow">Discuss the job</p><h2>Send the details to Royal Coat.</h2><p>Include the press, substrate, web width, speed and the result you need or the defect you are seeing.</p><a href="mailto:sunilnt@royalcoatworld.com?subject=Web%20Inspection%20and%20Camera%20Specification%20enquiry">Email the Team</a><small>sunilnt@royalcoatworld.com</small></aside>
+      </div>
+    </article>
+    <section class="related"><p class="eyebrow">Continue reading</p><h2>More Royal Coat Insights</h2><div>
+    <a href="/insights/how-to-choose-100-percent-label-inspection-system/"><span>Label Inspection &amp; Quality Control</span><strong>How to Choose a 100% Print Inspection System for Labels</strong></a>
+    <a href="/insights/foil-label-inspection-glare-false-rejects-lighting/"><span>Label Inspection Lighting</span><strong>Foil Label Inspection: Check Lighting Before Lowering Sensitivity</strong></a>
+    <a href="/insights/label-inspection-defect-master-setup/"><span>Print Inspection Setup</span><strong>100% Label Inspection: How to Build a Defect Master Without Constant False Alarms</strong></a></div></section>
+  </main>
+  <footer class="insight-footer">
+    <div><strong>Royal Coat</strong><p>Sales and application support across India, Bangladesh, Sri Lanka, Nigeria and Kenya.</p></div>
+    <div><a href="/">Company website</a><a href="/insights/">All Insights</a><a href="/privacy/">Privacy policy</a><a href="mailto:sunilnt@royalcoatworld.com">sunilnt@royalcoatworld.com</a></div>
+    <p class="copyright">© 2026 Royal Coat. Mumbai, India.</p>
+  </footer>
+</body>
+</html>
